@@ -3,8 +3,6 @@ jfdgjh i
 
 This is feature change
 
-
-
-    This is 2nd change
-
-h hsgna sf hsffs 
+This is feature change
+This is feature change
+This is feature change
